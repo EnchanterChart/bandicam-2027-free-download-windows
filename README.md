@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Bandicam 2027 logo" width="96"></p>
 <h1 align="center">Bandicam 2027</h1>
 <p align="center">Screen, game, webcam and audio recorder for Windows with hardware encoding, a built-in editor and AI transcription</p>
+<p align="center"><b>Bandicam 2027 27.0.7.2687 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -104,6 +105,14 @@ It depends on the GPU encoder. On NVIDIA, Intel or AMD hardware with NVENC, Quic
 Yes. Device mode picks up webcams, HDMI capture cards, Xbox, PlayStation and IPTV sources, and can record the device view together with a microphone.
 
 </details>
+
+<details>
+<summary>Where can I download Bandicam 2027 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Bandicam 2027 27.0.7.2687 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: bandicam 2027 free download, bandicam 2027 download for Windows.
+
+</details>
+
 
 ## Notes
 
