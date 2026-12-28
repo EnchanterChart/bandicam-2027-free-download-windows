@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_bandicam-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Bandicam 2027 is the current release of Bandisoft's screen recorder for Windows, build 27.0.7.2687 from 15 October 2026. It records the desktop, games, webcams and system or microphone audio into MP4 or AVI, using H.264 hardware encoders from NVIDIA, Intel and AMD when available, at up to 4K UHD resolution. Recording modes cover a selected rectangle, full screen, a specific window, games, HDMI or capture devices, and audio-only.
@@ -29,7 +29,7 @@ The free edition records up to five minutes per clip with no watermark on raw re
 ![Bandicam 2027 real-time drawing on the screen while recording](screenshots/bandicam-2027-3.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_bandicam-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -129,7 +129,7 @@ Use the download button on this page — it opens the Bandicam 2027 27.0.7.2687 
 Unofficial package page assembled by independent maintainers. Bandicam and Bandisoft are trademarks of Bandicam Company. Nothing here is sponsored or endorsed by them, and the build comes as is.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_bandicam-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
